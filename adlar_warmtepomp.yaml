@@ -16,7 +16,7 @@
 modbus:
   - name: adlar_wp
     type: tcp
-    host: 192.168.1.30
+    host: <<IP van ModBus Controller>>
     port: 8899
     timeout: 5
     delay: 2
